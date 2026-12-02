@@ -1,0 +1,40 @@
+---
+layout: project
+title: Automobile Air-Conditioning Refrigerant Conversion
+description: Comparing R-134a and R-1234yf in an automotive refrigeration cycle.
+permalink: /projects/automobile-ac/
+technologies:
+  - Thermodynamics
+  - Refrigeration cycle analysis
+featured: true
+---
+
+## Project overview
+
+For MAE 2210, I analyzed replacing R-134a with R-1234yf
+in an automobile air-conditioning system. Both systems
+provide 6.50 kW of cooling, with evaporator and condenser
+saturation temperatures of 5°C and 50°C.
+
+## Analysis
+
+I determined the operating pressures and thermodynamic
+states, then calculated refrigerant mass flow, compressor
+power, cooling COP, condenser heat rejection, and
+compressor inlet volumetric flow.
+
+## Results
+
+Compared with the supplied R-134a baseline, the R-1234yf
+calculation requires approximately 33.6% more mass flow,
+14.5% greater compressor displacement, and 11.3% more
+compressor power. The cooling COP decreases from
+3.63 to approximately 3.26.
+
+Published Climalife property tables were used because
+the referenced R-1234yf tables were absent from the
+provided handout.
+
+## Complete calculations
+
+[Read the complete project report]({{ '/assets/thermo-project.pdf' | relative_url }})
