@@ -9,10 +9,10 @@ featured: false
 permalink: /projects/automobile-ac/
 ---
 
-For my MAE 2210 thermodynamics project, I analyzed replacing R-134a with R-1234yf in an automobile air-conditioning system. The redesigned system had to maintain a cooling capacity of 6.50 kW while operating at evaporator and condenser saturation temperatures of 5°C and 50°C, respectively.
+For my MAE 2210 thermodynamics project, I analyzed replacing R-134a with R-1234yf in an automobile air-conditioning system. Both systems provide 6.50 kW of cooling at evaporator and condenser saturation temperatures of 5°C and 50°C.
 
-I determined the refrigerant operating pressures and thermodynamic states, then calculated mass flow, compressor power, cooling coefficient of performance, condenser heat rejection, and compressor inlet volumetric flow. Published Climalife R-1234yf property tables were used because the tables referenced in the assignment were not included in the provided handout.
+I calculated the operating pressures, thermodynamic states, refrigerant mass flow, compressor power, cooling coefficient of performance, condenser heat rejection, and compressor inlet volumetric flow. Published Climalife property tables were used because the referenced R-1234yf tables were absent from the provided handout.
 
-Compared with the supplied R-134a baseline, the R-1234yf system required approximately 33.6% more refrigerant mass flow, 14.5% greater compressor displacement, and 11.3% more compressor power. The cooling coefficient of performance decreased from 3.63 to approximately 3.26. These results show why maintaining the same cooling capacity with a different refrigerant can require changes to the compressor and expansion valve.
+Compared with the supplied R-134a baseline, R-1234yf required approximately 33.6% more mass flow, 14.5% greater compressor displacement, and 11.3% more compressor power. The cooling coefficient of performance decreased from 3.63 to approximately 3.26.
 
 [View the complete project report]({{ '/assets/thermo-project.pdf' | relative_url }})
