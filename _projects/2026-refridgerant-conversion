@@ -1,40 +1,18 @@
 ---
 layout: project
 title: Automobile Air-Conditioning Refrigerant Conversion
-description: Comparing R-134a and R-1234yf in an automotive refrigeration cycle.
-permalink: /projects/automobile-ac/
+description: Comparing R-134a and R-1234yf in an automobile air-conditioning system
 technologies:
   - Thermodynamics
-  - Refrigeration cycle analysis
-featured: true
+  - Refrigeration Cycle Analysis
+featured: false
+permalink: /projects/automobile-ac/
 ---
 
-## Project overview
+For my MAE 2210 thermodynamics project, I analyzed replacing R-134a with R-1234yf in an automobile air-conditioning system. The redesigned system had to maintain a cooling capacity of 6.50 kW while operating at evaporator and condenser saturation temperatures of 5°C and 50°C, respectively.
 
-For MAE 2210, I analyzed replacing R-134a with R-1234yf
-in an automobile air-conditioning system. Both systems
-provide 6.50 kW of cooling, with evaporator and condenser
-saturation temperatures of 5°C and 50°C.
+I determined the refrigerant operating pressures and thermodynamic states, then calculated mass flow, compressor power, cooling coefficient of performance, condenser heat rejection, and compressor inlet volumetric flow. Published Climalife R-1234yf property tables were used because the tables referenced in the assignment were not included in the provided handout.
 
-## Analysis
+Compared with the supplied R-134a baseline, the R-1234yf system required approximately 33.6% more refrigerant mass flow, 14.5% greater compressor displacement, and 11.3% more compressor power. The cooling coefficient of performance decreased from 3.63 to approximately 3.26. These results show why maintaining the same cooling capacity with a different refrigerant can require changes to the compressor and expansion valve.
 
-I determined the operating pressures and thermodynamic
-states, then calculated refrigerant mass flow, compressor
-power, cooling COP, condenser heat rejection, and
-compressor inlet volumetric flow.
-
-## Results
-
-Compared with the supplied R-134a baseline, the R-1234yf
-calculation requires approximately 33.6% more mass flow,
-14.5% greater compressor displacement, and 11.3% more
-compressor power. The cooling COP decreases from
-3.63 to approximately 3.26.
-
-Published Climalife property tables were used because
-the referenced R-1234yf tables were absent from the
-provided handout.
-
-## Complete calculations
-
-[Read the complete project report]({{ '/assets/thermo-project.pdf' | relative_url }})
+[View the complete project report]({{ '/assets/thermo-project.pdf' | relative_url }})
