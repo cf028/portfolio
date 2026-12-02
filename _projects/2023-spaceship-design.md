@@ -1,13 +1,12 @@
 ---
 layout: project
-title: Spaceship Design
-description: Just a spaceship that I designed
+title: Automobile Air-Conditioning Refrigerant Conversion
+description: Comparing R-134a and R-1234yf in an automobile air-conditioning system
 technologies:
-  - SolidWorks
-  - Machining
-featured: false   # change to true to always show this project on your home page
-image: /assets/images/spaceship-design.jpg
-imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
+  - Thermodynamics
+  - Refrigeration Cycle Analysis
+featured: false
+permalink: /projects/automobile-ac/
 ---
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
