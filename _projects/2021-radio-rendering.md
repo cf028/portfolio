@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Radio CAD Rendering
-description: Advanced CAD Project
+title: R-134a Baseline and Conversion to R-1234yf
+description: MAE 2210 Portfolio Project
 technologies:
   - Autodesk Fusion
 featured: false   # change to true to always show this project on your home page
