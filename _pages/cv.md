@@ -1,10 +1,10 @@
 ---
 layout: cv
-title: Résumé
+title: Experience & Skills
 permalink: /cv/
 ---
 
-# Résumé
+# Experience & Skills
 
 [Download my résumé (PDF)]({{ '/assets/CV.pdf' | relative_url }}) · [cf565@cornell.edu](mailto:cf565@cornell.edu)
 
