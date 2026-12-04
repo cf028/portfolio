@@ -20,16 +20,19 @@
         integrity="sha384-CK2SzKma4jA5H/MXDUU7i1TqZlCFaD4T01vtyDFvPlD97JQyS+IsSh1nI2EFbpyk" crossorigin="anonymous">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Merriweather:opsz,wght@18..144,400..700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Inter:wght@300..700&display=swap">
   <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/mesh.css' | relative_url }}?v=1">
 </head>
 
-<body>
+<body class="layout-{{ page.layout }}">
+  <div class="site-atmosphere" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
   <header>
     <nav class="navbar navbar-expand-lg">
       <div class="container-fluid page-inner">
-        <a class="navbar-brand" href="{{ "/" | relative_url }}">{{ site.title }}</a>
+        <a class="navbar-brand" href="{{ "/" | relative_url }}"><svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 5h20l10 19-10 19H14L4 24Z"/><path d="m14 33 18-20M10 26l13-15m1 26 14-16"/></svg><span>{{ site.title }}</span></a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                 aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
@@ -57,13 +60,13 @@
     </nav>
   </header>
 
-  <main class="container">
+  <main class="container" id="main-content">
     {{ content }}
   </main>
 
   <footer class="site-footer">
     <div class="page-inner">
-      &copy; {{ "now" | date: "%Y" }} {{ site.name }}. All rights not reserved.
+      &copy; {{ "now" | date: "%Y" }} {{ site.name }}. Mechanical Engineering.
     </div>
   </footer>
 
@@ -71,3 +74,4 @@
           integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>
+
