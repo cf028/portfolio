@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
 <title id="title">Automobile air-conditioning refrigerant conversion</title>
-<desc id="desc">R-1234yf cycle delivering 6.50 kW cooling with 1.993 kW compressor power and 8.493 kW condenser heat rejection.</desc>
+<desc id="desc">R-1234yf cycle delivering 6.50 kW cooling with 1.978 kW compressor power and 8.478 kW condenser heat rejection.</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#27465a"/></marker></defs>
 <rect width="1200" height="760" fill="#f5f7f8"/>
 <g font-family="Arial, Helvetica, sans-serif" fill="#17354a">
@@ -20,9 +20,9 @@
 </g>
 <g font-size="25"><text x="585" y="322">2</text><text x="965" y="458">3</text><text x="585" y="545">4</text><text x="275" y="458">1</text></g>
 <g font-size="23" fill="#536573" text-anchor="middle">
-<text x="255" y="267">Work input: 1.993 kW</text><text x="945" y="267">Heat rejected: 8.493 kW</text>
+<text x="255" y="267">Work input: 1.978 kW</text><text x="945" y="267">Heat rejected: 8.478 kW</text>
 <text x="255" y="652">Cooling: 6.500 kW · 5°C</text><text x="945" y="652">Isenthalpic throttling</text>
 </g>
 <path d="M70 694H1130" stroke="#cbd8dd"/>
-<text x="70" y="732" font-size="21">COP 3.262</text><text x="390" y="732" font-size="21">Displacement +14.5%</text><text x="790" y="732" font-size="21">Condensing temperature 50°C</text>
+<text x="70" y="732" font-size="21">COP 3.285</text><text x="390" y="732" font-size="21">Displacement +14.6%</text><text x="790" y="732" font-size="21">Condensing temperature 50°C</text>
 </g></svg>
