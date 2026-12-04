@@ -22,7 +22,7 @@ imagealt: Refrigeration cycle showing the compressor, condenser, expansion valve
 
 This MAE 2210 project compares R-134a and R-1234yf in an automobile air-conditioning system. The replacement must deliver the same **6.50 kW cooling capacity**, with evaporator and condenser saturation temperatures fixed at **5°C and 50°C**. The analysis determines how the refrigerant change affects component sizing and cycle performance.
 
-[Download the calculations (PDF)]({{ '/assets/thermo-handwritten.pdf' | relative_url }})
+[Download the calculations (PDF)]({{ '/assets/thermo-handwritten.pdf' | relative_url }}?v=2)
 
 **Property source:** [MAE 2210 R-1234yf Property Tables]({{ '/assets/R1234yf_Property_Tables_MAE2210_Textbook_Format.xlsx' | relative_url }}). The numerical summary uses the workbook’s Temperature Table and Superheated Vapor - Textbook sheets. The R-134a baseline is the one supplied in the assignment.
 
@@ -43,8 +43,8 @@ The model assumes steady operation, negligible pressure losses, negligible kinet
 ## Part A: Operating pressures
 
 <figure class="handwritten-work">
-  <a href="{{ '/assets/images/automobile-ac-handwritten/a-pressures.jpg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/automobile-ac-handwritten/a-pressures.jpg' | relative_url }}" width="633" height="255" alt="Handwritten saturation pressures, compressor pressure ratio, and percentage change." loading="lazy" style="display:block;width:100%;height:auto;">
+  <a href="{{ '/assets/images/automobile-ac-handwritten/a-pressures.jpg' | relative_url }}?v=2" target="_blank" rel="noopener">
+    <img src="{{ '/assets/images/automobile-ac-handwritten/a-pressures.jpg' | relative_url }}?v=2" width="648" height="249" alt="Handwritten saturation pressures, compressor pressure ratio, and percentage change." loading="lazy" style="display:block;width:100%;height:auto;">
   </a>
 </figure>
 
@@ -53,8 +53,8 @@ The model assumes steady operation, negligible pressure losses, negligible kinet
 ### Property lookups
 
 <figure class="handwritten-work">
-  <a href="{{ '/assets/images/automobile-ac-handwritten/a-properties.jpg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/automobile-ac-handwritten/a-properties.jpg' | relative_url }}" width="717" height="213" alt="Handwritten table of saturation pressures, liquid and vapor enthalpies, and entropies." loading="lazy" style="display:block;width:100%;height:auto;">
+  <a href="{{ '/assets/images/automobile-ac-handwritten/a-properties.jpg' | relative_url }}?v=2" target="_blank" rel="noopener">
+    <img src="{{ '/assets/images/automobile-ac-handwritten/a-properties.jpg' | relative_url }}?v=2" width="690" height="210" alt="Handwritten table of saturation pressures, liquid and vapor enthalpies, and entropies." loading="lazy" style="display:block;width:100%;height:auto;">
   </a>
 </figure>
 
@@ -63,24 +63,24 @@ Saturation properties are taken from the course workbook’s Temperature Table: 
 ### Compressor inlet and condenser outlet
 
 <figure class="handwritten-work">
-  <a href="{{ '/assets/images/automobile-ac-handwritten/b-states-1-3.jpg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/automobile-ac-handwritten/b-states-1-3.jpg' | relative_url }}" width="1350" height="258" alt="Handwritten properties for saturated vapor at state 1 and saturated liquid at state 3." loading="lazy" style="display:block;width:100%;height:auto;">
+  <a href="{{ '/assets/images/automobile-ac-handwritten/b-states-1-3.jpg' | relative_url }}?v=2" target="_blank" rel="noopener">
+    <img src="{{ '/assets/images/automobile-ac-handwritten/b-states-1-3.jpg' | relative_url }}?v=2" width="969" height="258" alt="Handwritten properties for saturated vapor at state 1 and saturated liquid at state 3." loading="lazy" style="display:block;width:100%;height:auto;">
   </a>
 </figure>
 
 ### Expansion-valve outlet
 
 <figure class="handwritten-work">
-  <a href="{{ '/assets/images/automobile-ac-handwritten/b-expansion-valve.jpg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/automobile-ac-handwritten/b-expansion-valve.jpg' | relative_url }}" width="1350" height="237" alt="Handwritten isenthalpic valve relation and state 4 quality calculation." loading="lazy" style="display:block;width:100%;height:auto;">
+  <a href="{{ '/assets/images/automobile-ac-handwritten/b-expansion-valve.jpg' | relative_url }}?v=2" target="_blank" rel="noopener">
+    <img src="{{ '/assets/images/automobile-ac-handwritten/b-expansion-valve.jpg' | relative_url }}?v=2" width="954" height="228" alt="Handwritten isenthalpic valve relation and state 4 quality calculation." loading="lazy" style="display:block;width:100%;height:auto;">
   </a>
 </figure>
 
 ### Compressor outlet
 
 <figure class="handwritten-work">
-  <a href="{{ '/assets/images/automobile-ac-handwritten/b-compression.jpg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/automobile-ac-handwritten/b-compression.jpg' | relative_url }}" width="1350" height="354" alt="Handwritten state 2s quality and enthalpy calculation, followed by the actual discharge enthalpy from compressor efficiency." loading="lazy" style="display:block;width:100%;height:auto;">
+  <a href="{{ '/assets/images/automobile-ac-handwritten/b-compression.jpg' | relative_url }}?v=2" target="_blank" rel="noopener">
+    <img src="{{ '/assets/images/automobile-ac-handwritten/b-compression.jpg' | relative_url }}?v=2" width="954" height="339" alt="Handwritten state 2s quality and enthalpy calculation, followed by the actual discharge enthalpy from compressor efficiency." loading="lazy" style="display:block;width:100%;height:auto;">
   </a>
 </figure>
 
@@ -115,22 +115,22 @@ State 2s is an efficiency reference rather than a state on the actual flow path.
 ## Part C: System performance
 
 <figure class="handwritten-work">
-  <a href="{{ '/assets/images/automobile-ac-handwritten/c-flow-and-power.jpg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/automobile-ac-handwritten/c-flow-and-power.jpg' | relative_url }}" width="1350" height="471" alt="Handwritten calculations for refrigeration effect, mass flow, and compressor power." loading="lazy" style="display:block;width:100%;height:auto;">
+  <a href="{{ '/assets/images/automobile-ac-handwritten/c-flow-and-power.jpg' | relative_url }}?v=2" target="_blank" rel="noopener">
+    <img src="{{ '/assets/images/automobile-ac-handwritten/c-flow-and-power.jpg' | relative_url }}?v=2" width="972" height="477" alt="Handwritten calculations for refrigeration effect, mass flow, and compressor power." loading="lazy" style="display:block;width:100%;height:auto;">
   </a>
 </figure>
 
 <figure class="handwritten-work">
-  <a href="{{ '/assets/images/automobile-ac-handwritten/c-cop-and-heat.jpg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/automobile-ac-handwritten/c-cop-and-heat.jpg' | relative_url }}" width="1350" height="360" alt="Handwritten calculations for cooling COP, condenser heat rejection, and compressor inlet volume flow." loading="lazy" style="display:block;width:100%;height:auto;">
+  <a href="{{ '/assets/images/automobile-ac-handwritten/c-cop-and-heat.jpg' | relative_url }}?v=2" target="_blank" rel="noopener">
+    <img src="{{ '/assets/images/automobile-ac-handwritten/c-cop-and-heat.jpg' | relative_url }}?v=2" width="954" height="348" alt="Handwritten calculations for cooling COP, condenser heat rejection, and compressor inlet volume flow." loading="lazy" style="display:block;width:100%;height:auto;">
   </a>
 </figure>
 
 ## Part D: Conversion comparison
 
 <figure class="handwritten-work">
-  <a href="{{ '/assets/images/automobile-ac-handwritten/d-comparison.jpg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/automobile-ac-handwritten/d-comparison.jpg' | relative_url }}" width="1350" height="453" alt="Percentage comparisons of mass flow, volume flow, displacement, compressor power, COP, and condenser duty." loading="lazy" style="display:block;width:100%;height:auto;">
+  <a href="{{ '/assets/images/automobile-ac-handwritten/d-comparison.jpg' | relative_url }}?v=2" target="_blank" rel="noopener">
+    <img src="{{ '/assets/images/automobile-ac-handwritten/d-comparison.jpg' | relative_url }}?v=2" width="960" height="489" alt="Percentage comparisons of mass flow, volume flow, displacement, compressor power, COP, and condenser duty." loading="lazy" style="display:block;width:100%;height:auto;">
   </a>
 </figure>
 
@@ -171,4 +171,4 @@ These results apply to the stated temperatures and efficiency. A physical system
 
 - MAE 2210, *Automobile Air-Conditioning System: R-134a Baseline and Conversion to R-1234yf*, supplied assignment and baseline.
 - [MAE 2210 R-1234yf Property Tables]({{ '/assets/R1234yf_Property_Tables_MAE2210_Textbook_Format.xlsx' | relative_url }}), course-provided workbook. Saturation values: Temperature Table, rows 13 and 22. Superheated values: Superheated Vapor - Textbook, cells Q1045 and D1079 for enthalpy and R1045 and E1079 for entropy. The workbook credits the 2025 ASHRAE Handbook—Fundamentals (SI) for saturation data and Chemours Opteon YF tables for superheated data.
-- [Calculations (PDF)]({{ '/assets/thermo-handwritten.pdf' | relative_url }}).
+- [Calculations (PDF)]({{ '/assets/thermo-handwritten.pdf' | relative_url }}?v=2).
