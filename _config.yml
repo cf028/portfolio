@@ -15,7 +15,7 @@ description              : "Mechanical engineering student at Cornell working on
 
 # Theme and Style
 theme: jekyll-theme-minimal
-color_scheme: light # light/default, dark, aqua, or desert
+color_scheme: dark # Base palette; shared mesh.css supplies the geometric theme
 
 sass:
   style: compressed
@@ -49,3 +49,16 @@ exclude:
   - Gemfile.lock
   - vendor/
 
+
+# New Markdown pages inherit the shared theme without specifying a layout.
+# Explicit layouts in an individual page take precedence.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project

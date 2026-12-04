@@ -45,8 +45,8 @@
                  href="{{ "/" | relative_url }}">Home</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link {% if page.url == '/projects/' %}active{% endif %}"
-                 {% if page.url == '/projects/' %}aria-current="page"{% endif %}
+              <a class="nav-link {% if page.url contains '/projects/' %}active{% endif %}"
+                 {% if page.url contains '/projects/' %}aria-current="page"{% endif %}
                  href="{{ "/projects/" | relative_url }}">Projects</a>
             </li>
             <li class="nav-item">
