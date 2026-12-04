@@ -3,7 +3,7 @@
 html { scroll-behavior:smooth; scroll-padding-top:7rem; }
 body { background:var(--mesh-bg); color:var(--mesh-ink); font-family:'Inter',system-ui,sans-serif; font-size:1rem; line-height:1.75; isolation:isolate; }
 body::selection { background:#a81730; color:#fff; }
-.site-atmosphere { position:absolute; z-index:-1; inset:0 0 auto; height:900px; background:linear-gradient(180deg,transparent 72%,var(--mesh-bg)),url('../images/portfolio-mesh.svg') center top / cover no-repeat; opacity:.32; pointer-events:none; }
+.site-atmosphere { position:absolute; z-index:-1; inset:0 0 auto; height:900px; background:linear-gradient(180deg,transparent 72%,var(--mesh-bg)),url('../images/speed-lines.svg') center top / cover no-repeat; opacity:.32; pointer-events:none; }
 .layout-home .site-atmosphere { height:100svh; min-height:760px; max-height:1100px; opacity:1; }
 h1,h2,h3,h4,h5,h6 { font-family:'Inter',system-ui,sans-serif; color:var(--mesh-ink); }
 h1 { font-weight:300; font-size:clamp(2.5rem,5.4vw,4.5rem); letter-spacing:-.055em; line-height:1.12; }
@@ -89,8 +89,8 @@ main hr { border-color:var(--mesh-line); opacity:1; }
 @media print { :root { color-scheme:light; } .site-atmosphere,.hero-scroll,.skip-link { display:none; } body,p,li,h1,h2,h3,h4,main a { color:#000 !important; } body,main table { background:#fff; } .project-card { background:#fff; border-color:#ccc; } .hero { min-height:0; padding:2rem 0; } .project-hero { max-width:100%; } }
 
 /* Cinematic image treatment keeps the text legible at every viewport. */
-.site-atmosphere { height:880px; opacity:1; background:linear-gradient(180deg,rgba(9,9,12,.62),#09090c 96%),linear-gradient(90deg,#09090c 5%,rgba(9,9,12,.72) 45%,rgba(9,9,12,.15)),url('../images/motorsport-lights.webp') center top / cover no-repeat; }
-.layout-home .site-atmosphere { height:100svh; min-height:760px; max-height:1100px; opacity:1; background:linear-gradient(180deg,rgba(9,9,12,.12) 58%,#09090c 100%),linear-gradient(90deg,rgba(9,9,12,.96),rgba(9,9,12,.75) 34%,rgba(9,9,12,.08) 72%),url('../images/motorsport-lights.webp') 58% center / cover no-repeat; }
+.site-atmosphere { height:880px; opacity:1; background:linear-gradient(180deg,rgba(9,9,12,.62),#09090c 96%),linear-gradient(90deg,#09090c 5%,rgba(9,9,12,.72) 45%,rgba(9,9,12,.15)),url('../images/speed-lines.svg') center top / cover no-repeat; }
+.layout-home .site-atmosphere { height:100svh; min-height:760px; max-height:1100px; opacity:1; background:linear-gradient(180deg,rgba(9,9,12,.12) 58%,#09090c 100%),linear-gradient(90deg,rgba(9,9,12,.96),rgba(9,9,12,.75) 34%,rgba(9,9,12,.08) 72%),url('../images/speed-lines.svg') 58% center / cover no-repeat; }
 .hero h1 { font-weight:600; letter-spacing:-.065em; text-shadow:0 3px 36px rgba(0,0,0,.35); }
 .hero-eyebrow { color:#ff9ba9; }
 .hero-links .button-primary { border-color:#ed2646; box-shadow:0 8px 32px rgba(237,38,70,.19); }
@@ -98,4 +98,4 @@ main hr { border-color:var(--mesh-line); opacity:1; }
 .project-card { border-radius:8px; }
 .project-card img,.project-hero { border-radius:5px; }
 .brand-mark { color:#ff4b66; }
-@media(max-width:640px) { .layout-home .site-atmosphere { min-height:740px; height:840px; background:linear-gradient(180deg,rgba(9,9,12,.35),rgba(9,9,12,.65) 65%,#09090c),linear-gradient(90deg,rgba(9,9,12,.8),rgba(9,9,12,.28)),url('../images/motorsport-lights.webp') 58% center / cover no-repeat; opacity:1; } }
+@media(max-width:640px) { .layout-home .site-atmosphere { min-height:740px; height:840px; background:linear-gradient(180deg,rgba(9,9,12,.35),rgba(9,9,12,.65) 65%,#09090c),linear-gradient(90deg,rgba(9,9,12,.8),rgba(9,9,12,.28)),url('../images/speed-lines.svg') 58% center / cover no-repeat; opacity:1; } }
