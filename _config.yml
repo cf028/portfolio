@@ -62,3 +62,7 @@ defaults:
       type: projects
     values:
       layout: project
+  - scope:
+      path: assets
+    values:
+      layout: null
