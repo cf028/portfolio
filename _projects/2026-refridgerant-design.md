@@ -11,13 +11,19 @@ image: /assets/images/automobile-ac-cycle.svg
 imagealt: Refrigeration cycle showing the compressor, condenser, expansion valve, and evaporator with calculated cooling and power requirements.
 ---
 
+<style>
+.project-table-scroll table { min-width: 760px; }
+.project-table-scroll th, .project-table-scroll td { overflow-wrap: normal; word-break: normal; }
+.handwritten-work { margin: 1.5rem 0; }
+</style>
+
+
 ## Project overview
 
 This MAE 2210 project compares R-134a and R-1234yf in an automobile air-conditioning system. The replacement must deliver the same **6.50 kW cooling capacity**, with evaporator and condenser saturation temperatures fixed at **5°C and 50°C**. The analysis determines how the refrigerant change affects component sizing and cycle performance.
 
-[Download the handwritten calculations (PDF)]({{ '/assets/thermo-handwritten.pdf' | relative_url }}) · [Typed calculation reference (PDF)]({{ '/assets/thermo-project.pdf' | relative_url }})
+[Download the calculations (PDF)]({{ '/assets/thermo-handwritten.pdf' | relative_url }})
 
-The handwritten draft is embedded alongside the corresponding analysis below. The scans retain the original calculations and labels; unused grid space has been trimmed. The typed state table, interpolation, and discussion remain available for reference.
 
 **Property-data note:** The provided assignment references R-1234yf property tables that were absent from the handout. This analysis uses published [Climalife R-1234yf tables](https://climalife.com/wp-content/uploads/2022/09/uploadsproductmediadocumenthfo-r-1234yf-en-3.pdf) as a documented substitute. Agreement with the course-specific tables remains unverified. The R-134a baseline is taken from the assignment; no R-134a properties are used in the R-1234yf calculations.
 
@@ -39,9 +45,8 @@ The model assumes steady operation, negligible pressure losses, negligible kinet
 
 <figure class="handwritten-work">
   <a href="{{ '/assets/images/automobile-ac-handwritten/a-pressures.jpg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/automobile-ac-handwritten/a-pressures.jpg' | relative_url }}" alt="Handwritten saturation pressures, compressor pressure ratio, and percentage change." loading="lazy" style="display:block;width:100%;height:auto;">
+    <img src="{{ '/assets/images/automobile-ac-handwritten/a-pressures.jpg' | relative_url }}" width="633" height="255" alt="Handwritten saturation pressures, compressor pressure ratio, and percentage change." loading="lazy" style="display:block;width:100%;height:auto;">
   </a>
-  <figcaption>Handwritten Part A: operating pressures and pressure ratio. Select the image to view it at full size.</figcaption>
 </figure>
 
 The saturation table has exact rows at both specified temperatures; temperature interpolation is unnecessary. All pressures are absolute.
@@ -60,9 +65,8 @@ For R-1234yf, **P₂/P₁ = 13.023 / 3.729 = 3.492**.
 
 <figure class="handwritten-work">
   <a href="{{ '/assets/images/automobile-ac-handwritten/a-properties.jpg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/automobile-ac-handwritten/a-properties.jpg' | relative_url }}" alt="Handwritten table of saturation pressures, liquid and vapor enthalpies, and entropies." loading="lazy" style="display:block;width:100%;height:auto;">
+    <img src="{{ '/assets/images/automobile-ac-handwritten/a-properties.jpg' | relative_url }}" width="717" height="213" alt="Handwritten table of saturation pressures, liquid and vapor enthalpies, and entropies." loading="lazy" style="display:block;width:100%;height:auto;">
   </a>
-  <figcaption>Handwritten property lookups. The condenser properties in the second row correspond to 50°C; the values and units are transcribed in the table below. Select the image to view it at full size.</figcaption>
 </figure>
 
 The following saturation properties come from Climalife's printed page 145 (PDF page 2). Subscripts f and g denote saturated liquid and saturated vapor.
@@ -78,18 +82,16 @@ The more precise zero-superheat volume entry on printed page 146 gives **v₁ = 
 
 <figure class="handwritten-work">
   <a href="{{ '/assets/images/automobile-ac-handwritten/b-states-1-3.jpg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/automobile-ac-handwritten/b-states-1-3.jpg' | relative_url }}" alt="Handwritten properties for saturated vapor at state 1 and saturated liquid at state 3." loading="lazy" style="display:block;width:100%;height:auto;">
+    <img src="{{ '/assets/images/automobile-ac-handwritten/b-states-1-3.jpg' | relative_url }}" width="1350" height="258" alt="Handwritten properties for saturated vapor at state 1 and saturated liquid at state 3." loading="lazy" style="display:block;width:100%;height:auto;">
   </a>
-  <figcaption>States 1 and 3. The handwritten label “condenser inlet” at state 1 should read “compressor inlet.” Select the image to view it at full size.</figcaption>
 </figure>
 
 ### Expansion-valve outlet
 
 <figure class="handwritten-work">
   <a href="{{ '/assets/images/automobile-ac-handwritten/b-expansion-valve.jpg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/automobile-ac-handwritten/b-expansion-valve.jpg' | relative_url }}" alt="Handwritten isenthalpic valve relation and state 4 quality calculation." loading="lazy" style="display:block;width:100%;height:auto;">
+    <img src="{{ '/assets/images/automobile-ac-handwritten/b-expansion-valve.jpg' | relative_url }}" width="1350" height="237" alt="Handwritten isenthalpic valve relation and state 4 quality calculation." loading="lazy" style="display:block;width:100%;height:auto;">
   </a>
-  <figcaption>Handwritten state 4 calculation. The saturated-liquid enthalpy is 206.504 kJ/kg, as listed in the typed property table. Select the image to view it at full size.</figcaption>
 </figure>
 
 Throttling gives **h₄ = h₃ = 269.851 kJ/kg**. At the evaporator pressure this is between the saturated-liquid and saturated-vapor values, so state 4 is a mixture:
@@ -102,9 +104,8 @@ Approximately 39.6% of the refrigerant mass is vapor immediately after the valve
 
 <figure class="handwritten-work">
   <a href="{{ '/assets/images/automobile-ac-handwritten/b-compression.jpg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/automobile-ac-handwritten/b-compression.jpg' | relative_url }}" alt="Handwritten state 2s quality and enthalpy calculation, followed by the actual discharge enthalpy from compressor efficiency." loading="lazy" style="display:block;width:100%;height:auto;">
+    <img src="{{ '/assets/images/automobile-ac-handwritten/b-compression.jpg' | relative_url }}" width="1350" height="354" alt="Handwritten state 2s quality and enthalpy calculation, followed by the actual discharge enthalpy from compressor efficiency." loading="lazy" style="display:block;width:100%;height:auto;">
   </a>
-  <figcaption>Handwritten compressor calculations for the isentropic reference and actual outlet. Select the image to view it at full size.</figcaption>
 </figure>
 
 At state 2s, **P₂s = 13.023 bar** and **s₂s = s₁ = 1.599 kJ/(kg·K)**. At this pressure, 1.231 < 1.599 < 1.609, so the reference state lies **inside the saturation dome**, rather than in the superheated region.
@@ -130,6 +131,8 @@ This exceeds the saturated-vapor enthalpy at the discharge pressure, so the actu
 
 ### Complete R-1234yf state table
 
+<div class="project-table-scroll" markdown="1" style="overflow-x:auto;">
+
 | State | Pressure (bar abs) | Temperature / phase | h (kJ/kg) | s (kJ/(kg·K)) | Quality or required volume |
 |---|---:|---|---:|---:|---|
 | 1: Compressor inlet | 3.729 | 5°C; saturated vapor | 366.521 | 1.599 | x = 1; v = 0.048207 m³/kg |
@@ -138,22 +141,22 @@ This exceeds the saturated-vapor enthalpy at the discharge pressure, so the actu
 | 3: Condenser outlet | 13.023 | 50°C; saturated liquid | 269.851 | 1.231 | x = 0 |
 | 4: Valve outlet | 3.729 | 5°C; saturated mixture | 269.851 | ≈1.25102 | x = 0.395877 |
 
-State 2s is an efficiency reference, not a state on the actual flow path. The additional entropy calculations and interpolation steps are shown in the PDF.
+</div>
+
+State 2s is an efficiency reference, not a state on the actual flow path.
 
 ## Part C: System performance
 
 <figure class="handwritten-work">
   <a href="{{ '/assets/images/automobile-ac-handwritten/c-flow-and-power.jpg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/automobile-ac-handwritten/c-flow-and-power.jpg' | relative_url }}" alt="Handwritten calculations for refrigeration effect, mass flow, and compressor power." loading="lazy" style="display:block;width:100%;height:auto;">
+    <img src="{{ '/assets/images/automobile-ac-handwritten/c-flow-and-power.jpg' | relative_url }}" width="1350" height="471" alt="Handwritten calculations for refrigeration effect, mass flow, and compressor power." loading="lazy" style="display:block;width:100%;height:auto;">
   </a>
-  <figcaption>Handwritten Part C, items 1–3: cooling per unit mass, refrigerant flow, and compressor power. Select the image to view it at full size.</figcaption>
 </figure>
 
 <figure class="handwritten-work">
   <a href="{{ '/assets/images/automobile-ac-handwritten/c-cop-and-heat.jpg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/automobile-ac-handwritten/c-cop-and-heat.jpg' | relative_url }}" alt="Handwritten calculations for cooling COP, condenser heat rejection, and compressor inlet volume flow." loading="lazy" style="display:block;width:100%;height:auto;">
+    <img src="{{ '/assets/images/automobile-ac-handwritten/c-cop-and-heat.jpg' | relative_url }}" width="1350" height="360" alt="Handwritten calculations for cooling COP, condenser heat rejection, and compressor inlet volume flow." loading="lazy" style="display:block;width:100%;height:auto;">
   </a>
-  <figcaption>Handwritten Part C, items 4–6: COP, condenser duty, and inlet volume flow. Select the image to view it at full size.</figcaption>
 </figure>
 
 | Quantity | Equation and substitution | R-1234yf result |
@@ -172,9 +175,8 @@ The independent condenser balance, ṁ(h₂ − h₃), also gives 8.49279 kW. Th
 
 <figure class="handwritten-work">
   <a href="{{ '/assets/images/automobile-ac-handwritten/d-comparison.jpg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/automobile-ac-handwritten/d-comparison.jpg' | relative_url }}" alt="Handwritten percentage comparisons of mass flow, volume flow, displacement, power, COP, and condenser duty, followed by an unfinished pressure-comparison line." loading="lazy" style="display:block;width:100%;height:auto;">
+    <img src="{{ '/assets/images/automobile-ac-handwritten/d-comparison.jpg' | relative_url }}" width="1350" height="453" alt="Handwritten percentage comparisons of mass flow, volume flow, displacement, power, COP, and condenser duty, followed by an unfinished pressure-comparison line." loading="lazy" style="display:block;width:100%;height:auto;">
   </a>
-  <figcaption>Handwritten Part D draft. Items 1–6 are shown; item 7 stops after writing the evaporator pressure. The completed pressure comparison and component discussion are retained in the typed sections below. Select the image to view it at full size.</figcaption>
 </figure>
 
 Percent changes use **100 × (R-1234yf / R-134a − 1)** and the supplied rounded baseline values.
@@ -235,5 +237,4 @@ The conversion maintains the specified cooling service with higher required comp
 
 - MAE 2210, *Automobile Air-Conditioning System: R-134a Baseline and Conversion to R-1234yf*, supplied assignment and baseline.
 - [Climalife, R-1234yf thermodynamic property tables](https://climalife.com/wp-content/uploads/2022/09/uploadsproductmediadocumenthfo-r-1234yf-en-3.pdf), printed pages 145–148: saturation, volume, enthalpy, and entropy. Entropies are rounded to 0.001 kJ/(kg·K); extra arithmetic digits do not imply equivalent property accuracy.
-- [Handwritten calculations (PDF)]({{ '/assets/thermo-handwritten.pdf' | relative_url }}).
-- [Typed calculation reference (PDF)]({{ '/assets/thermo-project.pdf' | relative_url }}).
+- [Calculations (PDF)]({{ '/assets/thermo-handwritten.pdf' | relative_url }}).
