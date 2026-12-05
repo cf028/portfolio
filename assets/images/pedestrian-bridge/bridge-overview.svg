@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+<title id="title">Tapered Warren pedestrian bridge</title>
+<desc id="desc">12 m span, four 3 m panels, upper chord at 2 m near the ends and 3 m centrally.</desc>
+<rect width="1200" height="640" fill="#0f1117"/>
+<g font-family="Inter,Arial,sans-serif"><text x="80" y="82" fill="#ff8d9d" font-size="17" letter-spacing="3">ENGRD 2020 / STRUCTURAL DESIGN</text><text x="80" y="134" fill="#fff" font-size="34">Tapered Warren pedestrian bridge</text>
+<path d="M90.0 480.0 L345.0 480.0" stroke="#a9cbd7" stroke-width="5" fill="none"/>
+<path d="M345.0 480.0 L600.0 480.0" stroke="#a9cbd7" stroke-width="5" fill="none"/>
+<path d="M600.0 480.0 L855.0 480.0" stroke="#a9cbd7" stroke-width="5" fill="none"/>
+<path d="M855.0 480.0 L1110.0 480.0" stroke="#a9cbd7" stroke-width="5" fill="none"/>
+<path d="M217.5 310.0 L472.5 225.0" stroke="#ff657e" stroke-width="5" fill="none"/>
+<path d="M472.5 225.0 L727.5 225.0" stroke="#ff657e" stroke-width="5" fill="none"/>
+<path d="M727.5 225.0 L982.5 310.0" stroke="#ff657e" stroke-width="5" fill="none"/>
+<path d="M90.0 480.0 L217.5 310.0" stroke="#ff657e" stroke-width="5" fill="none"/>
+<path d="M217.5 310.0 L345.0 480.0" stroke="#a9cbd7" stroke-width="5" fill="none"/>
+<path d="M345.0 480.0 L472.5 225.0" stroke="#a9cbd7" stroke-width="5" fill="none"/>
+<path d="M472.5 225.0 L600.0 480.0" stroke="#a9cbd7" stroke-width="5" fill="none"/>
+<path d="M600.0 480.0 L727.5 225.0" stroke="#a9cbd7" stroke-width="5" fill="none"/>
+<path d="M727.5 225.0 L855.0 480.0" stroke="#a9cbd7" stroke-width="5" fill="none"/>
+<path d="M855.0 480.0 L982.5 310.0" stroke="#a9cbd7" stroke-width="5" fill="none"/>
+<path d="M982.5 310.0 L1110.0 480.0" stroke="#ff657e" stroke-width="5" fill="none"/>
+<circle cx="90.0" cy="480.0" r="6" fill="#0f1117" stroke="#fff" stroke-width="2"/><text x="90.0" y="507.0" fill="#d6dce2" font-size="16" text-anchor="middle">B0</text>
+<circle cx="345.0" cy="480.0" r="6" fill="#0f1117" stroke="#fff" stroke-width="2"/><text x="345.0" y="507.0" fill="#d6dce2" font-size="16" text-anchor="middle">B1</text>
+<circle cx="600.0" cy="480.0" r="6" fill="#0f1117" stroke="#fff" stroke-width="2"/><text x="600.0" y="507.0" fill="#d6dce2" font-size="16" text-anchor="middle">B2</text>
+<circle cx="855.0" cy="480.0" r="6" fill="#0f1117" stroke="#fff" stroke-width="2"/><text x="855.0" y="507.0" fill="#d6dce2" font-size="16" text-anchor="middle">B3</text>
+<circle cx="1110.0" cy="480.0" r="6" fill="#0f1117" stroke="#fff" stroke-width="2"/><text x="1110.0" y="507.0" fill="#d6dce2" font-size="16" text-anchor="middle">B4</text>
+<circle cx="217.5" cy="310.0" r="6" fill="#0f1117" stroke="#fff" stroke-width="2"/><text x="217.5" y="292.0" fill="#d6dce2" font-size="16" text-anchor="middle">T0</text>
+<circle cx="472.5" cy="225.0" r="6" fill="#0f1117" stroke="#fff" stroke-width="2"/><text x="472.5" y="207.0" fill="#d6dce2" font-size="16" text-anchor="middle">T1</text>
+<circle cx="727.5" cy="225.0" r="6" fill="#0f1117" stroke="#fff" stroke-width="2"/><text x="727.5" y="207.0" fill="#d6dce2" font-size="16" text-anchor="middle">T2</text>
+<circle cx="982.5" cy="310.0" r="6" fill="#0f1117" stroke="#fff" stroke-width="2"/><text x="982.5" y="292.0" fill="#d6dce2" font-size="16" text-anchor="middle">T3</text>
+<g fill="none" stroke="#8a8f9c" stroke-width="1.5"><path d="M90 535h1020M90 527v16M345 527v16M600 527v16M855 527v16M1110 527v16"/><path d="M55 480V225M48 480h14M48 225h14"/></g>
+<text x="217.5" y="562" fill="#b8bdc8" font-size="16" text-anchor="middle">3 m</text>
+<text x="472.5" y="562" fill="#b8bdc8" font-size="16" text-anchor="middle">3 m</text>
+<text x="727.5" y="562" fill="#b8bdc8" font-size="16" text-anchor="middle">3 m</text>
+<text x="982.5" y="562" fill="#b8bdc8" font-size="16" text-anchor="middle">3 m</text>
+<text x="30" y="352" fill="#b8bdc8" font-size="16" text-anchor="middle" transform="rotate(-90 30 352)">3 m maximum depth</text><text x="80" y="610" fill="#a9b0bd" font-size="17">12 m span · 2 m bridge width · 3 tube sizes · 7.65 mm calculated deflection</text></g></svg>
