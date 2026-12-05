@@ -382,5 +382,3 @@ A buildable design would need the deck and transverse system sized and their loa
 - [Full design report (PDF)]({{ '/assets/downloads/pedestrian-bridge-design.pdf' | relative_url }}).
 - [Reproducible calculations and code (ZIP)]({{ '/assets/downloads/pedestrian-bridge-calculations.zip' | relative_url }}).
 - [Member results (CSV)]({{ '/assets/downloads/pedestrian-bridge-members.csv' | relative_url }}), [joint loads (CSV)]({{ '/assets/downloads/pedestrian-bridge-joint-loads.csv' | relative_url }}), and [50-case design comparison (CSV)]({{ '/assets/downloads/pedestrian-bridge-design-comparison.csv' | relative_url }}).
-
-**AI assistance:** ChatGPT/Codex assisted with concept development, analysis code, numerical checks, figures, and drafting. The report records the relevant revision prompts and iterations. The program checks are not presented as independent student verification.
