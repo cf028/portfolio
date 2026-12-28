@@ -47,6 +47,7 @@ I wanted a planner I would come back to, so it had to be something I liked looki
 - **School:** books study time backwards from each exam, paper and reading, and projects a GPA
 - **Fitness:** builds workouts around a goal, suggests the next weight, and shades a body map as each muscle gets its weekly sets
 - **Meals:** writes recipes that follow allergies and food rules, with a shopping list
+- **Money:** shows what is free to spend after bills and savings, and tracks budgets, debts and shared costs
 - **Voice:** takes spoken updates hands-free, with an optional link for Meta glasses
 
 <figure>
