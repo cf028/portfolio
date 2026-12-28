@@ -6,9 +6,9 @@ layout: default
 <div class="gallery-container">
   {{ content }}
 
-  <!-- One card per file in the _projects folder, newest first. -->
+  <!-- One card per file in the _projects folder, in the order set by `order`, then newest first. -->
   <div class="project-gallery">
-    {% assign newest = site.projects | reverse %}
+    {% assign newest = site.projects | reverse | sort: "order", "last" %}
     {% for project in newest %}
       {% include project-card.html project=project %}
     {% endfor %}

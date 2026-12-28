@@ -6,6 +6,8 @@ technologies:
   - Product Design
   - JavaScript
   - Three.js
+featured: true
+order: 2
 permalink: /projects/island-planner/
 image: /assets/images/island-planner/island.jpg
 imagealt: Voxel island with a windmill, library, garage, clock tower and cabin on a blue sea.
@@ -24,13 +26,13 @@ imagealt: Voxel island with a windmill, library, garage, clock tower and cabin o
 
 <div class="actions">
   <a href="https://cf028.github.io/planner/">Open the planner</a>
-  <a href="https://cf028.github.io/planner/?demo">Try a sample island</a>
+  <a href="https://cf028.github.io/planner/?demo">Try a fresh sample island</a>
   <a href="https://github.com/cf028/planner">View the code</a>
 </div>
 
 ## Project overview
 
-Island Planner builds a day-by-day plan from one short form. Each finished task lays bricks on a 3D island, and a new landmark goes up every week. It runs in the browser, and it is free with no account.
+Island Planner builds a day-by-day plan from one short form. Each finished task lays bricks on a 3D island, and a new landmark goes up every week. Each new term or season brings an island with a different look. It runs in the browser, and it is free with no account.
 
 I wanted a planner I would come back to, so it had to be something I liked looking at and could recover with after a bad week. There are no streaks, and missing a day costs nothing.
 
@@ -41,10 +43,21 @@ I wanted a planner I would come back to, so it had to be something I liked looki
 
 ## What it does
 
-- **School:** tracks grades, projects a GPA, and adds study steps before each exam
-- **Fitness:** gives sets, reps and moving pictures, with a voice coach that talks through each session
-- **Meals:** rewrites recipes and a shopping list around the ingredients you choose
-- **Goals:** spreads your own goals across the week and keeps main tasks to three a day
+- **Schedule:** fits study, meals, workouts and supplements around classes and calendar events
+- **School:** books study time backwards from each exam, paper and reading, and projects a GPA
+- **Fitness:** builds workouts around a goal, suggests the next weight, and shades a body map as each muscle gets its weekly sets
+- **Meals:** writes recipes that follow allergies and food rules, with a shopping list
+- **Voice:** takes spoken updates hands-free, with an optional link for Meta glasses
+
+<figure>
+  <img src="{{ '/assets/images/island-planner/plan.jpg' | relative_url }}" alt="Calendar page showing a week of classes, study blocks, meals and workouts." loading="lazy">
+  <figcaption>The planner fills the gaps in a real week.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/images/island-planner/gym.jpg' | relative_url }}" alt="Workout page with a list of lifts beside a front and back body map." loading="lazy">
+  <figcaption>The body map shows which muscles have had enough work this week.</figcaption>
+</figure>
 
 <figure>
   <img src="{{ '/assets/images/island-planner/courses.jpg' | relative_url }}" alt="School page with classes shown as books on a shelf above a study game." loading="lazy">
@@ -55,7 +68,7 @@ I wanted a planner I would come back to, so it had to be something I liked looki
 
 I set the goals, chose the features and directed the design. The code was written with Claude, Anthropic's AI model, over many rounds of feedback.
 
-The planner is plain JavaScript with Three.js for the island. Plans stay in the visitor's browser. Anyone who wants the same plan on several devices can sync it through a private GitHub repository they own.
+The planner is plain JavaScript with Three.js for the island. The planning and training rules come from published research, listed in the project notes. Plans stay in the visitor's browser. Anyone who wants the same plan on several devices can sync it through a private GitHub repository they own.
 
 [Read how it works on GitHub](https://github.com/cf028/planner/blob/main/docs/HOW-IT-WORKS.md)
 

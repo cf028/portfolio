@@ -6,6 +6,7 @@ technologies:
   - Thermodynamics
   - Refrigeration Cycle Analysis
 featured: true
+order: 3
 permalink: /projects/automobile-ac/
 image: /assets/images/automobile-ac-cycle.svg
 imagealt: Refrigeration cycle showing the compressor, condenser, expansion valve, and evaporator with calculated cooling and power requirements.

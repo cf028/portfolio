@@ -75,6 +75,7 @@ At the top of each page, between the `---` lines, is the **front matter**. Chang
 - `image` — the project's main picture. Any shape works; it is cropped to match the others.
 - `imagealt` — a short description of what that picture shows, for example `imagealt: Shaded CAD rendering of a 1940s tabletop radio`. A screen reader reads this aloud, and search engines read it, in place of the picture itself.
 - `featured` — your home page shows three projects: the three newest, unless you mark others with `featured: true`.
+- `order` — where the project sits in the list, starting at 1. Projects without it come after the ones that have it.
 
 Once you have pages of your own, **delete the example pages**, and delete the pictures in `assets/images` you are not using.
 
