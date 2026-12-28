@@ -22,7 +22,7 @@ layout: default
     <a href="{{ '/projects/' | relative_url }}">All projects</a>
   </div>
   <div class="project-gallery">
-    {% assign newest = site.projects | reverse %}
+    {% assign newest = site.projects | reverse | sort: "order", "last" %}
     {% assign featured = newest | where_exp: "p", "p.featured == true" %}
     {% assign rest = newest | where_exp: "p", "p.featured != true" %}
     {% assign selected = featured | concat: rest | slice: 0, 3 %}

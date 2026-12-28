@@ -7,6 +7,7 @@ technologies:
   - Structural Design
   - Manufacturing Planning
 featured: true
+order: 1
 permalink: /projects/protective-structures/
 image: /assets/images/protective-structures/slide-04-image-1.png
 imagealt: CAD view of the Cornell Racing monocoque with front and main roll hoops, braces, and front protection installed.
