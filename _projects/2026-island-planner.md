@@ -50,6 +50,7 @@ I wanted a planner I would come back to, so it had to be something I liked looki
 - **Money:** shows what is free to spend after bills and savings, and tracks budgets, debts and shared costs
 - **Applications:** books time to write each internship or job application before it closes
 - **Friends:** lets people visit each other's islands and build together
+- **Focus:** runs timed sessions that build the week's landmark, with four original lo-fi beats, a browser extension that blocks other sites, and an Android app that pins the phone
 - **Voice:** takes spoken updates hands-free, with an optional link for Meta glasses
 
 <figure>
@@ -65,6 +66,11 @@ I wanted a planner I would come back to, so it had to be something I liked looki
 <figure>
   <img src="{{ '/assets/images/island-planner/courses.jpg' | relative_url }}" alt="School page with classes shown as books on a shelf above a study game." loading="lazy">
   <figcaption>Classes sit on a shelf, and a study game brings back the questions you missed.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/images/island-planner/focus.jpg' | relative_url }}" alt="Focus session with a large timer above a half-built library on the sea." loading="lazy">
+  <figcaption>In a focus session, the building goes up as the timer runs.</figcaption>
 </figure>
 
 ## How it was made
