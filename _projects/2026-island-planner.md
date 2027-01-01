@@ -34,7 +34,7 @@ imagealt: Voxel island with a windmill, library, garage, clock tower and cabin o
 
 Island Planner builds a day-by-day plan from one short form. Each finished task lays bricks on a 3D island, and a new landmark goes up every week. Each new term or season brings an island with a different look. It runs in the browser, and it is free with no account.
 
-I wanted a planner I would come back to, so it had to be something I liked looking at and could recover with after a bad week. There are no streaks, and missing a day costs nothing.
+I wanted a planner I would come back to, so it had to be something I liked looking at and could recover with after a bad week. There are no streaks, and missing a day costs nothing. Any part of the plan can be added, changed or removed while it is running.
 
 <figure>
   <img src="{{ '/assets/images/island-planner/today.jpg' | relative_url }}" alt="Today page with the island above a week strip, main quests and an exam countdown." loading="lazy">
@@ -45,7 +45,7 @@ I wanted a planner I would come back to, so it had to be something I liked looki
 
 - **Schedule:** fits study, meals, workouts and supplements around classes and calendar events, with reminders on your phone
 - **School:** books study time backwards from each exam, paper and reading, and projects a GPA
-- **Fitness:** builds workouts around a goal, suggests the next weight, and shades a body map as each muscle gets its weekly sets
+- **Fitness:** builds workouts of 15 to 90 minutes around a goal, suggests the next weight, and shades a body map as each muscle gets its weekly sets
 - **Meals:** writes recipes that follow allergies and food rules, with a shopping list
 - **Money:** shows what is free to spend after bills and savings, and tracks budgets, debts and shared costs
 - **Applications:** books time to write each internship or job application before it closes
