@@ -48,7 +48,8 @@ I wanted a planner I would come back to, so it had to be something I liked looki
 - **Fitness:** builds workouts of 15 to 90 minutes around a goal, suggests the next weight, and shades a body map as each muscle gets its weekly sets
 - **Sports:** plans strength work around practices, games and the season
 - **Safety:** sets age and size limits on fitness, meal and weight features
-- **Meals:** writes recipes that follow allergies and food rules, with a shopping list
+- **Meals:** writes recipes that follow allergies and food rules, with a shopping list, and sets protein by goal
+- **Skincare:** keeps an optional morning and night routine
 - **Money:** shows what is free to spend after bills and savings, and tracks budgets, debts and shared costs
 - **Applications:** books time to write each internship or job application before it closes
 - **Friends:** lets people visit each other's islands and build together
