@@ -44,6 +44,7 @@ I wanted a planner I would come back to, so it had to be something I liked looki
 ## What it does
 
 - **Schedule:** fits study, meals, workouts and supplements around classes and calendar events, with reminders on your phone
+- **Repeating tasks:** takes any pattern in plain words, such as every 10 days or the first Friday of the month
 - **School:** books study time backwards from each exam, paper and reading, and projects a GPA
 - **Fitness:** builds workouts of 15 to 90 minutes around a goal, suggests the next weight, shades a body map as each muscle gets its weekly sets, and can track a weight average
 - **Sports:** plans strength work around practices, games and the season
@@ -51,6 +52,8 @@ I wanted a planner I would come back to, so it had to be something I liked looki
 - **Meals:** writes recipes that follow allergies and food rules, with a shopping list, and sizes every recipe so the day meets its targets however many meals there are. Portions follow changes to steps and workouts
 - **Weekly check:** compares real progress with the plan, looks at steps, sleep, lifts and body fat, and adjusts food and training. It backs off when someone says they feel unwell
 - **Skincare:** suggests a short routine for what someone wants and how their skin is
+- **Teeth:** writes a morning and night routine, with a two-minute brushing guide and checkup reminders
+- **Movement breaks:** offers short games for any age, with nothing to count
 - **Supplements:** gives ideas for each goal, and warns about daily limits and health conditions before anything is added
 - **Money:** shows what is free to spend after bills and savings, and tracks budgets, debts and shared costs
 - **Applications:** books time to write each internship or job application before it closes
