@@ -49,6 +49,7 @@ I wanted a planner I would come back to, so it had to be something I liked looki
 - **Sports:** plans strength work around practices, games and the season
 - **Safety:** sets age and size limits on fitness, meal and weight features
 - **Meals:** writes recipes that follow allergies and food rules, with a shopping list, and sizes every recipe so the day meets its targets however many meals there are. Portions follow changes to steps and workouts
+- **Weekly check:** compares real progress with the plan, looks at steps, sleep, lifts and body fat, and adjusts food and training. It backs off when someone says they feel unwell
 - **Skincare:** suggests a short routine for what someone wants and how their skin is
 - **Supplements:** gives ideas for each goal, and warns about daily limits and health conditions before anything is added
 - **Money:** shows what is free to spend after bills and savings, and tracks budgets, debts and shared costs
