@@ -49,7 +49,8 @@ I wanted a planner I would come back to, so it had to be something I liked looki
 - **Sports:** plans strength work around practices, games and the season
 - **Safety:** sets age and size limits on fitness, meal and weight features
 - **Meals:** writes recipes that follow allergies and food rules, with a shopping list, and sets protein by goal
-- **Skincare:** keeps an optional morning and night routine
+- **Skincare:** suggests a short routine for what someone wants and how their skin is
+- **Supplements:** gives ideas for each goal, and warns about daily limits and health conditions before anything is added
 - **Money:** shows what is free to spend after bills and savings, and tracks budgets, debts and shared costs
 - **Applications:** books time to write each internship or job application before it closes
 - **Friends:** lets people visit each other's islands and build together
